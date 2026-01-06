@@ -1,0 +1,16 @@
+apiVersion: astrabit.io/v1
+kind: Component
+metadata:
+  name: adex-image-assets
+  description: library component
+  tags:
+    -
+    -
+spec:
+  type: library
+  category: platform
+  domain: unknown
+  owner: unknown
+  lifecycle: production
+  runtime: unknown
+  framework: none
